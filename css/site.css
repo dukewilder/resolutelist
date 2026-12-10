@@ -1,4 +1,4 @@
-/* The Resolute List. One stylesheet.
+/* Railroaded. One stylesheet.
    Paper, presidential blue, flag red, and gold. Old Standard for display, Libre Franklin for text. */
 
 @font-face{font-family:'Old Standard TT';src:url(../fonts/OldStandardTT-Regular.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
@@ -45,12 +45,15 @@ ul{list-style:none}
 .masthead{padding-top:44px;text-align:center}
 .crest{display:inline-block;text-decoration:none;color:var(--navy)}
 .masthead .seal{width:176px;height:176px;margin:0 auto}
-.wordmark{display:block;margin-top:22px;font-family:var(--display);font-weight:400;font-size:clamp(21px,3vw,34px);line-height:1.2;letter-spacing:.24em;text-indent:.24em;text-transform:uppercase}
+.wordmark{display:block;margin-top:22px;font-family:var(--display);font-weight:700;font-size:clamp(28px,4.2vw,46px);line-height:1.15;letter-spacing:.26em;text-indent:.26em;text-transform:uppercase}
 .nav{display:flex;justify-content:center;gap:40px;margin-top:16px}
 .nav a{display:inline-block;padding:8px 2px;font-size:16px;font-weight:500;color:var(--navy);text-decoration:none;border-bottom:1px solid transparent}
 .nav a:hover{border-bottom-color:var(--red)}
-.ribbon{position:relative;height:7px;margin-top:26px;border-top:3px solid var(--navy)}
-.ribbon::after{content:"";position:absolute;left:0;right:0;top:3px;border-top:1px solid var(--red)}
+/* a length of track: two rails over evenly spaced ties */
+.track{height:14px;margin-top:28px;background:
+  linear-gradient(var(--navy),var(--navy)) 0 3px/100% 2px no-repeat,
+  linear-gradient(var(--navy),var(--navy)) 0 9px/100% 2px no-repeat,
+  repeating-linear-gradient(90deg,var(--navy) 0 3px,transparent 3px 16px)}
 
 /* hero */
 .hero{padding:72px 0 92px;text-align:center}

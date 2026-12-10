@@ -1,4 +1,4 @@
-// The Resolute List. Preview build: the form checks its fields and sends nothing.
+// Railroaded. Preview build: the form checks its fields and sends nothing.
 (function () {
   var form = document.getElementById('case-form');
   if (!form) return;
